@@ -3,7 +3,7 @@ name = "sc7a20htr"
 description = "Platform-independent embedded-hal-async driver for the SC7A20HTR accelerometer"
 version = "0.1.0"
 edition = "2021"
-authors = ["AtlasAero"]
+authors = ["AtlasAero GmbH"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/atlas-aero/rt-SC7A20HTR"
 documentation = "https://docs.rs/sc7a20htr"
@@ -16,7 +16,7 @@ include = ["src/**", "Cargo.toml", "README.md", "DEVELOPMENT.md", "LICENSE", "LI
 embedded-hal-async = "1.0.0"
 
 [dev-dependencies]
-mockall = "0.13.1"
+mockall = "0.15.0"
 futures = { version = "0.3.31", default-features = false, features = ["executor"] }
 
 [features]
